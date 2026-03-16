@@ -1,0 +1,21 @@
+# Visual Studio 임시 파일
+.vs/
+out/
+build/
+*.user
+*.sln
+*.vcxproj
+*.filters
+
+# 컴파일 결과물
+*.obj
+*.exe
+*.pdb
+*.lib
+
+# 설정 파일 (보안을 위해 개인 DB 정보가 담긴 파일은 제외하는 것이 정석입니다)
+# 만약 샘플 정보를 보여주고 싶다면 config.sample.json으로 이름을 바꿔서 올리세요.
+config.json
+
+# 로그 파일
+Log/
