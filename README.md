@@ -1,4 +1,4 @@
-﻿# 🚀 DBProcessMgr (Attendance System Backend)
+﻿# 🚀 DBProcessMgr
 비동기 스레드 풀 기반의 C++ 데이터베이스 처리 엔진입니다.
 
 ### 🛠 Tech Stack
